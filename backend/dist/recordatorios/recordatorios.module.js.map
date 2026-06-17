@@ -1,0 +1,1 @@
+{"version":3,"file":"recordatorios.module.js","sourceRoot":"","sources":["../../src/recordatorios/recordatorios.module.ts"],"names":[],"mappings":";;;;;;;;;AAAA,2CAAwC;AACxC,mEAA+D;AAC/D,mFAA+E;AAMxE,IAAM,mBAAmB,GAAzB,MAAM,mBAAmB;CAAG,CAAA;AAAtB,kDAAmB;8BAAnB,mBAAmB;IAJ/B,IAAA,eAAM,EAAC;QACN,OAAO,EAAE,CAAC,4CAAoB,CAAC;QAC/B,SAAS,EAAE,CAAC,4CAAoB,CAAC;KAClC,CAAC;GACW,mBAAmB,CAAG"}
